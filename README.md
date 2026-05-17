@@ -1,7 +1,5 @@
 # Mini Coding Tasks — Matching, Parking, Prime
 
-Short, focused solutions for three recruiter tasks.
-
 What’s included
 - matchingSystem.js — Suggests matches between lost & found items with a confidence score (description, color, location, time).
 - parkingSystem.js — Simple smart parking logic that prevents duplicate entries and supports exit.
